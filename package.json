@@ -68,7 +68,7 @@
     "@shgysk8zer0/eslint-config": "^1.0.1",
     "@shgysk8zer0/js-utils": "^1.0.1",
     "netlify-cli": "^27.0.1",
-    "rollup": "^4.59.0"
+    "rollup": "^5.1.0"
   },
   "dependencies": {
     "@shgysk8zer0/consts": "^1.0.7",
